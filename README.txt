@@ -1,0 +1,1 @@
+HEDAYTULLAH & YOUNUS website\n\nد کتلو لپاره index.html په Chrome کې خلاص کړئ. د لوګو فایل logo.png باید له index.html سره په همدې فولډر کې وي.\nدا نسخه لا انټرنېټ ته نه ده خپره شوې؛ یوازې د کمپیوټر لپاره ده.\n
