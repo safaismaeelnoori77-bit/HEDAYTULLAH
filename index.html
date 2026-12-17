@@ -1,46 +1,151 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ps" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HEDAYTULLAH & YOUNUS — Trade, Import and Export, Kandahar, Afghanistan.">
-  <title>HEDAYTULLAH &amp; YOUNUS</title>
-  <style>
-    *{box-sizing:border-box}
-    body{margin:0;background:#101010;color:#f7f2e8;font-family:Tahoma,Arial,sans-serif;line-height:1.8}
-    header{padding:28px 16px 18px;text-align:center;background:linear-gradient(135deg,#080808,#292016)}
-    .logo{display:block;width:min(330px,88vw);height:auto;margin:0 auto 16px;border-radius:12px}
-    h1{font-size:clamp(25px,5vw,38px);margin:8px 0;color:#e9bd59;direction:ltr}
-    .tagline{font-size:clamp(15px,3vw,20px);color:#eee;direction:ltr;margin:4px 0}
-    main{max-width:850px;margin:20px auto;padding:0 16px}
-    section{background:#1b1b1b;border:1px solid #715522;border-radius:14px;padding:22px;margin:16px 0}
-    h2{color:#e9bd59;margin-top:0}
-    p{margin:8px 0}
-    .contact{display:inline-block;background:#d6a83e;color:#15110a;text-decoration:none;font-weight:bold;padding:10px 20px;border-radius:9px;direction:ltr}
-    footer{text-align:center;color:#c9b98e;padding:22px 12px;font-size:14px}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HEDAYTULLAH & YOUNUS - Trade, Import and Export">
+<title>HEDAYTULLAH & YOUNUS</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#101010;color:#f7f2e8;
+ font-family:Tahoma,Arial,sans-serif;line-height:1.8
+}
+header{
+ padding:20px 12px;text-align:center;
+ background:linear-gradient(135deg,#080808,#292016)
+}
+.languages{margin:10px auto 20px}
+.languages button{
+ background:#292016;color:#fff;
+ border:1px solid #d6a83e;border-radius:20px;
+ padding:8px 12px;margin:3px;cursor:pointer;
+ font-size:15px
+}
+.languages button:hover,
+.languages button.active{background:#d6a83e;color:#111}
+.logo{
+ display:block;width:min(330px,88vw);
+ height:auto;margin:0 auto 16px;border-radius:12px
+}
+h1{color:#e9bd59;font-size:clamp(25px,5vw,38px)}
+.tagline{font-size:20px;color:#eee;direction:ltr}
+main{max-width:850px;margin:20px auto;padding:0 16px}
+section{
+ background:#1b1b1b;border:1px solid #715522;
+ border-radius:14px;padding:22px;margin:16px 0
+}
+h2{color:#e9bd59;margin-top:0}
+.contact{
+ display:inline-block;background:#d6a83e;color:#15110a;
+ text-decoration:none;font-weight:bold;
+ padding:10px 20px;border-radius:9px;direction:ltr
+}
+footer{text-align:center;color:#c9b98e;padding:22px}
+</style>
 </head>
+
 <body>
-  <header>
-    <img class="logo" src="logo.png" alt="HEDAYTULLAH & YOUNUS company logo">
-    <h1>HEDAYTULLAH &amp; YOUNUS</h1>
-    <p class="tagline">TRADE | IMPORT | EXPORT</p>
-  </header>
-  <main>
-    <section>
-      <h2>زموږ په اړه</h2>
-      <p>HEDAYTULLAH &amp; YOUNUS د سوداګرۍ، وارداتو او صادراتو شرکت دی.</p>
-    </section>
-    <section>
-      <h2>موقعیت</h2>
-      <p>کندهار، افغانستان</p>
-    </section>
-    <section>
-      <h2>اړیکه</h2>
-      <p>د اړیکې لپاره دې شمېرې ته زنګ ووهئ:</p>
-      <a class="contact" href="tel:+93798723721">0798723721</a>
-    </section>
-  </main>
-  <footer>© HEDAYTULLAH &amp; YOUNUS</footer>
+
+<header>
+<div class="languages">
+<button onclick="changeLanguage('en')">🇬🇧 English</button>
+<button onclick="changeLanguage('ps')">پښتو</button>
+<button onclick="changeLanguage('fa')">دری</button>
+<button onclick="changeLanguage('ar')">العربية</button>
+<button onclick="changeLanguage('ur')">اردو</button>
+</div>
+
+<img class="logo" src="logo.png" alt="Company Logo">
+<h1>HEDAYTULLAH &amp; YOUNUS</h1>
+<p class="tagline">TRADE | IMPORT | EXPORT</p>
+</header>
+
+<main>
+<section>
+<h2 id="aboutTitle">زموږ په اړه</h2>
+<p id="aboutText">HEDAYTULLAH & YOUNUS د سوداګرۍ، وارداتو او صادراتو شرکت دی.</p>
+</section>
+
+<section>
+<h2 id="locationTitle">موقعیت</h2>
+<p id="locationText">کندهار، افغانستان</p>
+</section>
+
+<section>
+<h2 id="contactTitle">اړیکه</h2>
+<p id="contactText">د اړیکې لپاره دې شمېرې ته زنګ ووهئ:</p>
+<a class="contact" href="tel:+93798723721">0798723721</a>
+</section>
+</main>
+
+<footer>© HEDAYTULLAH &amp; YOUNUS</footer>
+
+<script>
+const translations = {
+en:{
+about:"About Us",
+aboutText:"HEDAYTULLAH & YOUNUS is a trade, import and export company.",
+location:"Location",
+locationText:"Kandahar, Afghanistan",
+contact:"Contact",
+contactText:"Call this number to contact us:"
+},
+ps:{
+about:"زموږ په اړه",
+aboutText:"HEDAYTULLAH & YOUNUS د سوداګرۍ، وارداتو او صادراتو شرکت دی.",
+location:"موقعیت",
+locationText:"کندهار، افغانستان",
+contact:"اړیکه",
+contactText:"د اړیکې لپاره دې شمېرې ته زنګ ووهئ:"
+},
+fa:{
+about:"درباره ما",
+aboutText:"شرکت HEDAYTULLAH & YOUNUS در بخش تجارت، واردات و صادرات فعالیت می‌کند.",
+location:"موقعیت",
+locationText:"قندهار، افغانستان",
+contact:"تماس",
+contactText:"برای تماس با ما به این شماره زنگ بزنید:"
+},
+ar:{
+about:"من نحن",
+aboutText:"شركة HEDAYTULLAH & YOUNUS تعمل في مجال التجارة والاستيراد والتصدير.",
+location:"الموقع",
+locationText:"قندهار، أفغانستان",
+contact:"اتصل بنا",
+contactText:"للتواصل معنا اتصل بهذا الرقم:"
+},
+ur:{
+about:"ہمارے بارے میں",
+aboutText:"HEDAYTULLAH & YOUNUS تجارت، درآمد اور برآمد کی کمپنی ہے۔",
+location:"مقام",
+locationText:"قندھار، افغانستان",
+contact:"رابطہ",
+contactText:"رابطے کے لیے اس نمبر پر کال کریں:"
+}
+};
+
+function changeLanguage(lang){
+ const t=translations[lang];
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="en"?"ltr":"rtl";
+
+ document.getElementById("aboutTitle").textContent=t.about;
+ document.getElementById("aboutText").textContent=t.aboutText;
+ document.getElementById("locationTitle").textContent=t.location;
+ document.getElementById("locationText").textContent=t.locationText;
+ document.getElementById("contactTitle").textContent=t.contact;
+ document.getElementById("contactText").textContent=t.contactText;
+
+ document.querySelectorAll(".languages button").forEach(b=>{
+ b.classList.remove("active");
+ });
+ event.currentTarget.classList.add("active");
+}
+
+changeLanguage("ps");
+</script>
+
 </body>
 </html>
