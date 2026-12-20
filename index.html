@@ -1,61 +1,235 @@
-```html
-<style>
-.main-menu {
-  background: linear-gradient(90deg, #080808, #292016);
-  padding: 15px 10px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  border-bottom: 2px solid #d6a83e;
-  box-shadow: 0 4px 12px rgba(0,0,0,.5);
-}
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
 
-.main-menu a {
-  color: #f7f2e8;
-  text-decoration: none;
-  padding: 10px 17px;
-  border: 1px solid transparent;
-  border-radius: 8px;
-  font-size: 16px;
-  font-weight: bold;
-  transition: .3s;
-}
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HEDAYTULLAH & YOUNUS - Trade, Import and Export in Kandahar, Afghanistan.">
+  <title>HEDAYTULLAH & YOUNUS</title>
 
-.main-menu a:hover {
-  background: #d6a83e;
-  color: #111;
-  border-color: #fff;
-  transform: translateY(-2px);
-}
+  <style>
+    /* General styles */
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-.main-menu a:focus {
-  outline: 2px solid #e9bd59;
-}
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f2eb;
+      color: #222;
+      line-height: 1.7;
+    }
 
-@media(max-width:600px) {
-  .main-menu {
-    gap: 5px;
-    padding: 10px 5px;
-  }
+    /* Header */
+    .site-header {
+      background: linear-gradient(90deg, #080808, #292016);
+      color: #d6a83e;
+      text-align: center;
+      padding: 35px 15px;
+    }
 
-  .main-menu a {
-    font-size: 14px;
-    padding: 8px 10px;
-  }
-}
-</style>
+    .site-header h1 {
+      margin: 0;
+      font-size: 30px;
+    }
 
-<nav class="main-menu" dir="rtl">
-  <a href="#contact">اړیکه</a>
-  <a href="#global-companies">نړیوال شرکتونه</a>
-  <a href="#production">تولیدي بهیر</a>
-  <a href="#products">زموږ محصولات</a>
-  <a href="#about">زموږ په اړه</a>
-  <a href="#home">کورپاڼه</a>
-</nav>
-```
+    .site-header p {
+      color: white;
+      margin: 5px 0;
+    }
+
+    /* Navigation */
+    .main-menu {
+      background: linear-gradient(90deg, #080808, #292016);
+      padding: 15px 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 2px solid #d6a83e;
+      box-shadow: 0 4px 12px rgba(0,0,0,.5);
+    }
+
+    .main-menu a {
+      color: #f7f2e8;
+      text-decoration: none;
+      padding: 10px 17px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    .main-menu a:hover {
+      background: #d6a83e;
+      color: #111;
+      border-color: white;
+      transform: translateY(-2px);
+    }
+
+    .main-menu a:focus {
+      outline: 2px solid #e9bd59;
+    }
+
+    /* Main sections */
+    section {
+      padding: 45px 20px;
+      text-align: center;
+      min-height: 180px;
+      border-bottom: 1px solid #ddd;
+      scroll-margin-top: 85px;
+    }
+
+    section h2 {
+      color: #9b711c;
+      margin-top: 0;
+    }
+
+    /* Products */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      max-width: 1100px;
+      margin: 25px auto;
+    }
+
+    .products-grid img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid #d6a83e;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #080808;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* WhatsApp */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      padding: 13px 18px;
+      border-radius: 30px;
+      font-weight: bold;
+      z-index: 2000;
+    }
+
+    .whatsapp:hover {
+      background: #128C7E;
+    }
+
+    /* Mobile layout */
+    @media (max-width: 600px) {
+      .site-header h1 {
+        font-size: 23px;
+      }
+
+      .main-menu {
+        gap: 5px;
+        padding: 10px 5px;
+      }
+
+      .main-menu a {
+        font-size: 14px;
+        padding: 8px 10px;
+      }
+
+      section {
+        padding: 30px 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="home">
+    <h1>HEDAYTULLAH & YOUNUS</h1>
+    <p>TRADE | IMPORT | EXPORT</p>
+    <p>ESTABLISHED IN 2006</p>
+    <p>KANDAHAR, AFGHANISTAN</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-menu" aria-label="اصلي مینو">
+    <a href="#contact">اړیکه</a>
+    <a href="#global-companies">نړیوال شرکتونه</a>
+    <a href="#production">تولیدي بهیر</a>
+    <a href="#products">زموږ محصولات</a>
+    <a href="#about">زموږ په اړه</a>
+    <a href="#home">کورپاڼه</a>
+  </nav>
+
+  <!-- Main content -->
+  <main>
+
+    <section id="contact">
+      <h2>اړیکه</h2>
+      <p>د اړیکو لپاره له موږ سره تماس ونیسئ.</p>
+      <p>WhatsApp: 0700355986</p>
+    </section>
+
+    <section id="global-companies">
+      <h2>نړیوال شرکتونه</h2>
+      <p>زموږ نړیوالې سوداګریزې اړیکې.</p>
+    </section>
+
+    <section id="production">
+      <h2>تولیدي بهیر</h2>
+      <p>زموږ د تولید او سوداګرۍ بهیر.</p>
+    </section>
+
+    <section id="products">
+      <h2>زموږ محصولات</h2>
+
+      <div class="products-grid">
+        <!-- د محصولاتو عکسونه دلته اضافه کړئ -->
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>زموږ په اړه</h2>
+      <p>
+        HEDAYTULLAH & YOUNUS د سوداګرۍ، وارداتو او صادراتو شرکت دی.
+        په 2006 کال کې په کندهار، افغانستان کې تأسیس شوی.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>HEDAYTULLAH & YOUNUS</p>
+    <p>TRADE | IMPORT | EXPORT</p>
+    <p>© 2026 All Rights Reserved</p>
+  </footer>
+
+  <!-- WhatsApp button -->
+  <a
+    class="whatsapp"
+    href="https://wa.me/93700355986"
+    target="_blank"
+    rel="noopener noreferrer">
+    🟢 Contact Us on WhatsApp
+  </a>
+
+</body>
+</html>
