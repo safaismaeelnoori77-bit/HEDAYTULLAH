@@ -2,234 +2,405 @@
 <html lang="ps" dir="rtl">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="HEDAYTULLAH & YOUNUS - Trade, Import and Export in Kandahar, Afghanistan.">
-  <title>HEDAYTULLAH & YOUNUS</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="HEDAYTULLAH & YOUNUS - Trade, Import and Export in Kandahar, Afghanistan.">
+<title>HEDAYTULLAH & YOUNUS</title>
 
-  <style>
-    /* General styles */
-    * {
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
+<style>
+:root {
+  --gold: #d6a83e;
+  --dark: #080808;
+  --brown: #292016;
+  --light: #f7f2e8;
+}
 
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f5f2eb;
-      color: #222;
-      line-height: 1.7;
-    }
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-    /* Header */
-    .site-header {
-      background: linear-gradient(90deg, #080808, #292016);
-      color: #d6a83e;
-      text-align: center;
-      padding: 35px 15px;
-    }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f2eb;
+  color: #222;
+  line-height: 1.7;
+}
 
-    .site-header h1 {
-      margin: 0;
-      font-size: 30px;
-    }
+/* HEADER */
+.site-header {
+  background: linear-gradient(90deg, var(--dark), var(--brown));
+  color: var(--gold);
+  text-align: center;
+  padding: 25px 15px 35px;
+}
 
-    .site-header p {
-      color: white;
-      margin: 5px 0;
-    }
+.logo {
+  display: block;
+  width: 330px;
+  max-width: 90%;
+  height: auto;
+  margin: 15px auto 25px;
+  border-radius: 12px;
+}
 
-    /* Navigation */
-    .main-menu {
-      background: linear-gradient(90deg, #080808, #292016);
-      padding: 15px 10px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      border-bottom: 2px solid #d6a83e;
-      box-shadow: 0 4px 12px rgba(0,0,0,.5);
-    }
+.site-header h1 {
+  font-size: 30px;
+  margin: 10px 0;
+}
 
-    .main-menu a {
-      color: #f7f2e8;
-      text-decoration: none;
-      padding: 10px 17px;
-      border: 1px solid transparent;
-      border-radius: 8px;
-      font-size: 16px;
-      font-weight: bold;
-      transition: .3s;
-    }
+.site-header p {
+  color: white;
+  margin: 5px 0;
+}
 
-    .main-menu a:hover {
-      background: #d6a83e;
-      color: #111;
-      border-color: white;
-      transform: translateY(-2px);
-    }
+/* LANGUAGES */
+.languages {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
 
-    .main-menu a:focus {
-      outline: 2px solid #e9bd59;
-    }
+.languages button {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  padding: 8px 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
 
-    /* Main sections */
-    section {
-      padding: 45px 20px;
-      text-align: center;
-      min-height: 180px;
-      border-bottom: 1px solid #ddd;
-      scroll-margin-top: 85px;
-    }
+.languages button:hover,
+.languages button.active {
+  background: var(--gold);
+  color: #111;
+}
 
-    section h2 {
-      color: #9b711c;
-      margin-top: 0;
-    }
+/* NAVIGATION */
+.main-menu {
+  background: linear-gradient(90deg, var(--dark), var(--brown));
+  padding: 15px 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 2px solid var(--gold);
+  box-shadow: 0 4px 12px rgba(0,0,0,.5);
+}
 
-    /* Products */
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 15px;
-      max-width: 1100px;
-      margin: 25px auto;
-    }
+.main-menu a {
+  color: var(--light);
+  text-decoration: none;
+  padding: 10px 17px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: .3s;
+}
 
-    .products-grid img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-      border-radius: 10px;
-      border: 2px solid #d6a83e;
-    }
+.main-menu a:hover {
+  background: var(--gold);
+  color: #111;
+}
 
-    /* Footer */
-    .site-footer {
-      background: #080808;
-      color: white;
-      text-align: center;
-      padding: 20px;
-    }
+/* SECTIONS */
+section {
+  padding: 45px 20px;
+  text-align: center;
+  min-height: 180px;
+  border-bottom: 1px solid #ddd;
+  scroll-margin-top: 85px;
+}
 
-    /* WhatsApp */
-    .whatsapp {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: #25D366;
-      color: white;
-      text-decoration: none;
-      padding: 13px 18px;
-      border-radius: 30px;
-      font-weight: bold;
-      z-index: 2000;
-    }
+section h2 {
+  color: #9b711c;
+  margin-top: 0;
+}
 
-    .whatsapp:hover {
-      background: #128C7E;
-    }
+/* PRODUCTS */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  max-width: 1100px;
+  margin: 25px auto;
+}
 
-    /* Mobile layout */
-    @media (max-width: 600px) {
-      .site-header h1 {
-        font-size: 23px;
-      }
+.products-grid img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid var(--gold);
+  background: #ddd;
+}
 
-      .main-menu {
-        gap: 5px;
-        padding: 10px 5px;
-      }
+/* FOOTER */
+.site-footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
 
-      .main-menu a {
-        font-size: 14px;
-        padding: 8px 10px;
-      }
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  text-decoration: none;
+  padding: 13px 18px;
+  border-radius: 30px;
+  font-weight: bold;
+  z-index: 2000;
+  box-shadow: 0 3px 10px rgba(0,0,0,.25);
+}
 
-      section {
-        padding: 30px 12px;
-      }
-    }
-  </style>
+.whatsapp:hover {
+  background: #128C7E;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .site-header h1 {
+    font-size: 23px;
+  }
+
+  .main-menu {
+    gap: 5px;
+    padding: 10px 5px;
+  }
+
+  .main-menu a {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  section {
+    padding: 30px 12px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .products-grid img {
+    height: 150px;
+  }
+
+  .whatsapp {
+    bottom: 12px;
+    right: 12px;
+    font-size: 13px;
+    padding: 11px 14px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <!-- Header -->
-  <header class="site-header" id="home">
-    <h1>HEDAYTULLAH & YOUNUS</h1>
-    <p>TRADE | IMPORT | EXPORT</p>
-    <p>ESTABLISHED IN 2006</p>
-    <p>KANDAHAR, AFGHANISTAN</p>
-  </header>
+<!-- HEADER -->
+<header class="site-header" id="home">
 
-  <!-- Navigation -->
-  <nav class="main-menu" aria-label="اصلي مینو">
-    <a href="#contact">اړیکه</a>
-    <a href="#global-companies">نړیوال شرکتونه</a>
-    <a href="#production">تولیدي بهیر</a>
-    <a href="#products">زموږ محصولات</a>
-    <a href="#about">زموږ په اړه</a>
-    <a href="#home">کورپاڼه</a>
-  </nav>
+  <!-- FIVE LANGUAGES -->
+  <div class="languages">
+    <button class="active" onclick="changeLanguage('ps', this)">پښتو</button>
+    <button onclick="changeLanguage('en', this)">🇬🇧 English</button>
+    <button onclick="changeLanguage('fa', this)">دری</button>
+    <button onclick="changeLanguage('ar', this)">العربية</button>
+    <button onclick="changeLanguage('ur', this)">اردو</button>
+  </div>
 
-  <!-- Main content -->
-  <main>
+  <!-- COMPANY LOGO -->
+  <img class="logo" src="logo.png" alt="HEDAYTULLAH & YOUNUS Logo">
 
-    <section id="contact">
-      <h2>اړیکه</h2>
-      <p>د اړیکو لپاره له موږ سره تماس ونیسئ.</p>
-      <p>WhatsApp: 0700355986</p>
-    </section>
+  <h1>HEDAYTULLAH & YOUNUS</h1>
+  <p>TRADE | IMPORT | EXPORT</p>
+  <p>ESTABLISHED IN 2006</p>
+  <p>KANDAHAR, AFGHANISTAN</p>
 
-    <section id="global-companies">
-      <h2>نړیوال شرکتونه</h2>
-      <p>زموږ نړیوالې سوداګریزې اړیکې.</p>
-    </section>
+</header>
 
-    <section id="production">
-      <h2>تولیدي بهیر</h2>
-      <p>زموږ د تولید او سوداګرۍ بهیر.</p>
-    </section>
+<!-- NAVIGATION -->
+<nav class="main-menu">
+  <a href="#contact" data-i18n="contact">اړیکه</a>
+  <a href="#global-companies" data-i18n="global">نړیوال شرکتونه</a>
+  <a href="#production" data-i18n="production">تولیدي بهیر</a>
+  <a href="#products" data-i18n="products">زموږ محصولات</a>
+  <a href="#about" data-i18n="about">زموږ په اړه</a>
+  <a href="#home" data-i18n="home">کورپاڼه</a>
+</nav>
 
-    <section id="products">
-      <h2>زموږ محصولات</h2>
+<main>
 
-      <div class="products-grid">
-        <!-- د محصولاتو عکسونه دلته اضافه کړئ -->
-      </div>
-    </section>
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 data-i18n="contact">اړیکه</h2>
+    <p data-i18n="contactText">د اړیکو لپاره له موږ سره تماس ونیسئ.</p>
+    <p>WhatsApp: 0700355986</p>
+  </section>
 
-    <section id="about">
-      <h2>زموږ په اړه</h2>
-      <p>
-        HEDAYTULLAH & YOUNUS د سوداګرۍ، وارداتو او صادراتو شرکت دی.
-        په 2006 کال کې په کندهار، افغانستان کې تأسیس شوی.
-      </p>
-    </section>
+  <!-- GLOBAL COMPANIES -->
+  <section id="global-companies">
+    <h2 data-i18n="global">نړیوال شرکتونه</h2>
+    <p data-i18n="globalText">زموږ نړیوالې سوداګریزې اړیکې.</p>
+  </section>
 
-  </main>
+  <!-- PRODUCTION -->
+  <section id="production">
+    <h2 data-i18n="production">تولیدي بهیر</h2>
+    <p data-i18n="productionText">زموږ د تولید او سوداګرۍ بهیر.</p>
+  </section>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <p>HEDAYTULLAH & YOUNUS</p>
-    <p>TRADE | IMPORT | EXPORT</p>
-    <p>© 2026 All Rights Reserved</p>
-  </footer>
+  <!-- PRODUCTS -->
+  <section id="products">
+    <h2 data-i18n="products">زموږ محصولات</h2>
 
-  <!-- WhatsApp button -->
-  <a
-    class="whatsapp"
-    href="https://wa.me/93700355986"
-    target="_blank"
-    rel="noopener noreferrer">
-    🟢 Contact Us on WhatsApp
-  </a>
+    <div class="products-grid">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.01 PM.jpeg" alt="Product 1">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.02 PM.jpeg" alt="Product 2">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.03 PM.jpeg" alt="Product 3">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.04 PM (1).jpeg" alt="Product 4">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.04 PM.jpeg" alt="Product 5">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.05 PM.jpeg" alt="Product 6">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.07 PM.jpeg" alt="Product 7">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.08 PM (1).jpeg" alt="Product 8">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.08 PM.jpeg" alt="Product 9">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.09 PM (1).jpeg" alt="Product 10">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.09 PM.jpeg" alt="Product 11">
+      <img src="WhatsApp Image 2026-12-19 at 3.57.10 PM.jpeg" alt="Product 12">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 data-i18n="about">زموږ په اړه</h2>
+    <p data-i18n="aboutText">
+      HEDAYTULLAH & YOUNUS د سوداګرۍ، وارداتو او صادراتو شرکت دی.
+      په 2006 کال کې په کندهار، افغانستان کې تأسیس شوی.
+    </p>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <p>HEDAYTULLAH & YOUNUS</p>
+  <p>TRADE | IMPORT | EXPORT</p>
+  <p>© 2026 All Rights Reserved</p>
+</footer>
+
+<!-- WHATSAPP -->
+<a class="whatsapp"
+   href="https://wa.me/93700355986"
+   target="_blank"
+   rel="noopener noreferrer">
+  🟢 Contact Us on WhatsApp
+</a>
+
+<script>
+const translations = {
+  ps: {
+    dir: "rtl",
+    contact: "اړیکه",
+    global: "نړیوال شرکتونه",
+    production: "تولیدي بهیر",
+    products: "زموږ محصولات",
+    about: "زموږ په اړه",
+    home: "کورپاڼه",
+    contactText: "د اړیکو لپاره له موږ سره تماس ونیسئ.",
+    globalText: "زموږ نړیوالې سوداګریزې اړیکې.",
+    productionText: "زموږ د تولید او سوداګرۍ بهیر.",
+    aboutText: "HEDAYTULLAH & YOUNUS د سوداګرۍ، وارداتو او صادراتو شرکت دی. په 2006 کال کې په کندهار، افغانستان کې تأسیس شوی."
+  },
+  en: {
+    dir: "ltr",
+    contact: "Contact",
+    global: "Global Companies",
+    production: "Production Process",
+    products: "Our Products",
+    about: "About Us",
+    home: "Home",
+    contactText: "Contact us for more information.",
+    globalText: "Our international business connections.",
+    productionText: "Our production and business process.",
+    aboutText: "HEDAYTULLAH & YOUNUS is a trade, import and export company established in 2006 in Kandahar, Afghanistan."
+  },
+  fa: {
+    dir: "rtl",
+    contact: "تماس با ما",
+    global: "شرکت‌های بین‌المللی",
+    production: "روند تولید",
+    products: "محصولات ما",
+    about: "درباره ما",
+    home: "صفحه اصلی",
+    contactText: "برای معلومات بیشتر با ما تماس بگیرید.",
+    globalText: "روابط تجارتی بین‌المللی ما.",
+    productionText: "روند تولید و تجارت ما.",
+    aboutText: "شرکت HEDAYTULLAH & YOUNUS در بخش تجارت، واردات و صادرات فعالیت دارد و در سال ۲۰۰۶ در قندهار، افغانستان تأسیس شده است."
+  },
+  ar: {
+    dir: "rtl",
+    contact: "اتصل بنا",
+    global: "الشركات العالمية",
+    production: "عملية الإنتاج",
+    products: "منتجاتنا",
+    about: "من نحن",
+    home: "الرئيسية",
+    contactText: "اتصل بنا للحصول على مزيد من المعلومات.",
+    globalText: "علاقاتنا التجارية الدولية.",
+    productionText: "عملية الإنتاج والتجارة لدينا.",
+    aboutText: "شركة HEDAYTULLAH & YOUNUS تعمل في التجارة والاستيراد والتصدير، تأسست عام 2006 في قندهار، أفغانستان."
+  },
+  ur: {
+    dir: "rtl",
+    contact: "رابطہ",
+    global: "بین الاقوامی کمپنیاں",
+    production: "پیداواری عمل",
+    products: "ہماری مصنوعات",
+    about: "ہمارے بارے میں",
+    home: "صفحہ اول",
+    contactText: "مزید معلومات کے لیے ہم سے رابطہ کریں۔",
+    globalText: "ہمارے بین الاقوامی کاروباری تعلقات۔",
+    productionText: "ہمارا پیداواری اور کاروباری عمل۔",
+    aboutText: "HEDAYTULLAH & YOUNUS تجارت، درآمدات اور برآمدات کی کمپنی ہے، جو 2006 میں قندھار، افغانستان میں قائم ہوئی۔"
+  }
+};
+
+function changeLanguage(language, button) {
+  const selected = translations[language];
+  if (!selected) return;
+
+  document.documentElement.lang = language;
+  document.documentElement.dir = selected.dir;
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.dataset.i18n;
+    if (selected[key]) {
+      element.textContent = selected[key];
+    }
+  });
+
+  document.querySelectorAll(".languages button").forEach(item => {
+    item.classList.remove("active");
+  });
+
+  button.classList.add("active");
+}
+</script>
 
 </body>
 </html>
