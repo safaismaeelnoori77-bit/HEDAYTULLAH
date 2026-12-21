@@ -102,9 +102,10 @@ nav a:hover {
 
 .hero {
   min-height: 420px;
-  background: linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.35)),
-  url("logo.png") center/cover no-repeat,
-  #173d35;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.35)),
+    url("logo.png") center/cover no-repeat,
+    #173d35;
   color: white;
   display: flex;
   align-items: center;
@@ -137,6 +138,7 @@ nav a:hover {
 section {
   padding: 55px 20px;
   text-align: center;
+  scroll-margin-top: 75px;
 }
 
 .section-title {
@@ -243,9 +245,22 @@ footer {
 }
 
 @media(max-width:600px) {
-  header h1 { font-size: 23px; }
-  .hero h2 { font-size: 28px; }
-  nav { position: relative; }
+  header h1 {
+    font-size: 23px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  nav {
+    position: relative;
+  }
+
+  .whatsapp {
+    right: 10px;
+    bottom: 10px;
+  }
 }
 </style>
 </head>
@@ -281,58 +296,138 @@ footer {
 <div class="hero" id="home">
   <div>
     <h2>HEDAYTULLAH & YOUNUS</h2>
-    <p data-ps="سوداګري، واردات او صادرات" data-en="Trade, Import and Export" data-fa="تجارت، واردات و صادرات" data-ar="التجارة والاستيراد والتصدير" data-ur="تجارت، درآمد اور برآمد">سوداګري، واردات او صادرات</p>
-    <a href="#contact" class="gold-button" data-ps="له موږ سره اړیکه" data-en="Contact Us" data-fa="تماس با ما" data-ar="اتصل بنا" data-ur="ہم سے رابطہ کریں">له موږ سره اړیکه</a>
+    <p data-ps="سوداګري، واردات او صادرات"
+       data-en="Trade, Import and Export"
+       data-fa="تجارت، واردات و صادرات"
+       data-ar="التجارة والاستيراد والتصدير"
+       data-ur="تجارت، درآمد اور برآمد">
+       سوداګري، واردات او صادرات
+    </p>
+
+    <a href="#contact" class="gold-button"
+       data-ps="له موږ سره اړیکه"
+       data-en="Contact Us"
+       data-fa="تماس با ما"
+       data-ar="اتصل بنا"
+       data-ur="ہم سے رابطہ کریں">
+       له موږ سره اړیکه
+    </a>
   </div>
 </div>
 
 <section id="about">
-  <h2 class="section-title" data-ps="زموږ په اړه" data-en="About Us" data-fa="درباره ما" data-ar="من نحن" data-ur="ہمارے بارے میں">زموږ په اړه</h2>
+  <h2 class="section-title"
+      data-ps="زموږ په اړه"
+      data-en="About Us"
+      data-fa="درباره ما"
+      data-ar="من نحن"
+      data-ur="ہمارے بارے میں">
+      زموږ په اړه
+  </h2>
+
   <div class="about-box">
     <h3>HEDAYTULLAH & YOUNUS</h3>
-    <p data-ps="زموږ شرکت په ۲۰۰۶ کال کې په کندهار، افغانستان کې تأسیس شوی. زموږ فعالیتونه سوداګري، واردات او صادرات دي." data-en="Established in 2006 in Kandahar, Afghanistan. Our business focuses on trade, import and export." data-fa="شرکت ما در سال ۲۰۰۶ در قندهار افغانستان تأسیس شده است. فعالیت ما تجارت، واردات و صادرات است." data-ar="تأسست شركتنا عام 2006 في قندهار، أفغانستان. نعمل في التجارة والاستيراد والتصدير." data-ur="ہماری کمپنی 2006 میں قندھار، افغانستان میں قائم ہوئی۔ ہمارا کاروبار تجارت، درآمد اور برآمد ہے۔">
-      زموږ شرکت په ۲۰۰۶ کال کې په کندهار، افغانستان کې تأسیس شوی. زموږ فعالیتونه سوداګري، واردات او صادرات دي.
+    <p data-ps="زموږ شرکت په ۲۰۰۶ کال کې په کندهار، افغانستان کې تأسیس شوی. زموږ فعالیتونه سوداګري، واردات او صادرات دي."
+       data-en="Established in 2006 in Kandahar, Afghanistan. Our business focuses on trade, import and export."
+       data-fa="شرکت ما در سال ۲۰۰۶ در قندهار افغانستان تأسیس شده است. فعالیت ما تجارت، واردات و صادرات است."
+       data-ar="تأسست شركتنا عام 2006 في قندهار، أفغانستان. نعمل في التجارة والاستيراد والتصدير."
+       data-ur="ہماری کمپنی 2006 میں قندھار، افغانستان میں قائم ہوئی۔ ہمارا کاروبار تجارت، درآمد اور برآمد ہے۔">
+       زموږ شرکت په ۲۰۰۶ کال کې په کندهار، افغانستان کې تأسیس شوی. زموږ فعالیتونه سوداګري، واردات او صادرات دي.
     </p>
   </div>
 </section>
 
 <section class="products" id="products">
-  <h2 class="section-title" data-ps="زموږ محصولات" data-en="Our Products" data-fa="محصولات ما" data-ar="منتجاتنا" data-ur="ہماری مصنوعات">زموږ محصولات</h2>
+  <h2 class="section-title"
+      data-ps="زموږ محصولات"
+      data-en="Our Products"
+      data-fa="محصولات ما"
+      data-ar="منتجاتنا"
+      data-ur="ہماری مصنوعات">
+      زموږ محصولات
+  </h2>
 
   <div class="product-grid">
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.01%20PM.jpeg" alt="Product 1"><h3>Product 1</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.01%20PM.jpeg" alt="Product 1">
+      <h3>Product 1</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.02%20PM.jpeg" alt="Product 2"><h3>Product 2</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.02%20PM.jpeg" alt="Product 2">
+      <h3>Product 2</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.03%20PM.jpeg" alt="Product 3"><h3>Product 3</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.03%20PM.jpeg" alt="Product 3">
+      <h3>Product 3</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.04%20PM%20%281%29.jpeg" alt="Product 4"><h3>Product 4</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.04%20PM%20%281%29.jpeg" alt="Product 4">
+      <h3>Product 4</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.04%20PM.jpeg" alt="Product 5"><h3>Product 5</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.04%20PM.jpeg" alt="Product 5">
+      <h3>Product 5</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.05%20PM.jpeg" alt="Product 6"><h3>Product 6</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.05%20PM.jpeg" alt="Product 6">
+      <h3>Product 6</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.07%20PM.jpeg" alt="Product 7"><h3>Product 7</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.07%20PM.jpeg" alt="Product 7">
+      <h3>Product 7</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.08%20PM%20%281%29.jpeg" alt="Product 8"><h3>Product 8</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.08%20PM%20%281%29.jpeg" alt="Product 8">
+      <h3>Product 8</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.08%20PM.jpeg" alt="Product 9"><h3>Product 9</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.08%20PM.jpeg" alt="Product 9">
+      <h3>Product 9</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.09%20PM%20%281%29.jpeg" alt="Product 10"><h3>Product 10</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.09%20PM%20%281%29.jpeg" alt="Product 10">
+      <h3>Product 10</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.09%20PM.jpeg" alt="Product 11"><h3>Product 11</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.09%20PM.jpeg" alt="Product 11">
+      <h3>Product 11</h3>
+    </div>
 
-    <div class="product-card"><img src="WhatsApp%20Image%202026-12-19%20at%203.57.10%20PM.jpeg" alt="Product 12"><h3>Product 12</h3></div>
+    <div class="product-card">
+      <img src="WhatsApp%20Image%202026-12-19%20at%203.57.10%20PM.jpeg" alt="Product 12">
+      <h3>Product 12</h3>
+    </div>
 
   </div>
 </section>
 
-<section id="production">  id="production">
-  <h2 class="section-title">زموږ تولیدي بهیر</h2>
+<!-- PRODUCTION SECTION - FIXED -->
+<section id="production">
+
+  <h2 class="section-title"
+      data-ps="زموږ تولیدي بهیر"
+      data-en="Our Production Process"
+      data-fa="فرآیند تولید ما"
+      data-ar="عملية الإنتاج"
+      data-ur="ہمارا پیداواری عمل">
+      زموږ تولیدي بهیر
+  </h2>
+
   <p>HEDAYTULLAH & YOUNUS</p>
 
   <div class="info-grid">
+
     <div class="info-card">
       🏭
       <h3>تولید</h3>
@@ -356,27 +451,52 @@ footer {
       <h3>نړیوال صادرات</h3>
       <p>Global Export</p>
     </div>
-  </div>
-</section>
+
   </div>
 </section>
 
+<!-- GLOBAL COMPANIES SECTION -->
 <section id="global-companies">
-  <h2 class="section-title" data-ps="نړیوال شرکتونه" data-en="Global Companies" data-fa="شرکت‌های جهانی" data-ar="الشركات العالمية" data-ur="عالمی کمپنیاں">نړیوال شرکتونه</h2>
+
+  <h2 class="section-title"
+      data-ps="نړیوال شرکتونه"
+      data-en="Global Companies"
+      data-fa="شرکت‌های جهانی"
+      data-ar="الشركات العالمية"
+      data-ur="عالمی کمپنیاں">
+      نړیوال شرکتونه
+  </h2>
+
   <div class="about-box">
-    <p data-ps="موږ د سوداګرۍ، وارداتو او صادراتو په برخه کې د نړیوالو همکاریو لپاره کار کوو." data-en="We work towards international cooperation in trade, import and export." data-fa="ما برای همکاری‌های بین‌المللی در بخش تجارت، واردات و صادرات فعالیت می‌کنیم." data-ar="نعمل على التعاون الدولي في مجال التجارة والاستيراد والتصدير." data-ur="ہم تجارت، درآمد اور برآمد کے شعبے میں بین الاقوامی تعاون کے لیے کام کرتے ہیں۔">
-      موږ د سوداګرۍ، وارداتو او صادراتو په برخه کې د نړیوالو همکاریو لپاره کار کوو.
+    <p data-ps="موږ د سوداګرۍ، وارداتو او صادراتو په برخه کې د نړیوالو همکاریو لپاره کار کوو."
+       data-en="We work towards international cooperation in trade, import and export."
+       data-fa="ما برای همکاری‌های بین‌المللی در بخش تجارت، واردات و صادرات فعالیت می‌کنیم."
+       data-ar="نعمل على التعاون الدولي في مجال التجارة والاستيراد والتصدير."
+       data-ur="ہم تجارت، درآمد اور برآمد کے شعبے میں بین الاقوامی تعاون کے لیے کام کرتے ہیں۔">
+       موږ د سوداګرۍ، وارداتو او صادراتو په برخه کې د نړیوالو همکاریو لپاره کار کوو.
     </p>
   </div>
+
 </section>
 
+<!-- CONTACT SECTION -->
 <section class="contact" id="contact">
-  <h2 class="section-title" data-ps="اړیکه له موږ سره" data-en="Contact Us" data-fa="تماس با ما" data-ar="اتصل بنا" data-ur="ہم سے رابطہ کریں">اړیکه له موږ سره</h2>
+
+  <h2 class="section-title"
+      data-ps="اړیکه له موږ سره"
+      data-en="Contact Us"
+      data-fa="تماس با ما"
+      data-ar="اتصل بنا"
+      data-ur="ہم سے رابطہ کریں">
+      اړیکه له موږ سره
+  </h2>
+
   <p>HEDAYTULLAH & YOUNUS</p>
   <p>📍 Kandahar, Afghanistan</p>
   <p>📞 <a href="tel:0798723721">0798723721</a></p>
   <p>WhatsApp: <a href="https://wa.me/93700355986">0700355986</a></p>
   <p>TRADE | IMPORT | EXPORT</p>
+
 </section>
 
 <footer>
@@ -385,18 +505,26 @@ footer {
   <p>All Rights Reserved.</p>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/93700355986" target="_blank">
-  🟢 Contact Us on WhatsApp
+<a class="whatsapp"
+   href="https://wa.me/93700355986"
+   target="_blank"
+   rel="noopener noreferrer">
+   🟢 Contact Us on WhatsApp
 </a>
 
 <script>
 function changeLanguage(lang) {
+
   document.querySelectorAll("[data-" + lang + "]").forEach(function(element) {
     element.textContent = element.getAttribute("data-" + lang);
   });
 
   document.documentElement.lang = lang;
-  document.documentElement.dir = (lang === "ps" || lang === "fa" || lang === "ar" || lang === "ur") ? "rtl" : "ltr";
+
+  document.documentElement.dir =
+    (lang === "ps" || lang === "fa" || lang === "ar" || lang === "ur")
+    ? "rtl"
+    : "ltr";
 }
 </script>
 
